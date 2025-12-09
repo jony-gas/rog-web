@@ -1,0 +1,98 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+@import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css");
+
+:root{
+    --color-primario-500: red;
+    --color-primario-75: #7F7F7F;
+    --color-primario-50: #6F6F6F;
+    --color-primario-0: white;
+
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: white
+}
+
+ul, ol{
+    list-style: none;
+}
+.content-container{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 1335px;
+    height: 50px;
+    padding: 0px 20px;
+}
+
+.btn-primary{
+    background-color: black;
+    border-color: white;
+    border: none;
+    width: 24px;
+    height: 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.btn-primary:hover{
+    border-color: red;
+    border: none;
+    background-color: black;
+    cursor: pointer;
+}
+
+.header{
+    background-color: black;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 1335px;
+    height: 50px;
+    padding: 0px 20px;
+    
+
+}
+
+.header__logo-container{
+    width: 160px;
+    height: 30px;
+    fill: red;
+    display: flex;
+    align-items: center;
+
+}
+
+.header__nav-list{
+    display: flex;
+
+
+}
+
+.header__nav-item{
+    margin: 0 10px;
+    color: white;
+
+}
+
+
+.header__nav-item:hover{
+    color: red
+    cursor: pointer;
+}
+
+.header__actions{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 175px;
+    height: 50px;
+    
+}
+
